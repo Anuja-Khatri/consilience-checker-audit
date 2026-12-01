@@ -66,6 +66,8 @@ Two legs, on OpenAI's published checker code at pinned commits (`SOURCES.yaml`):
 
 Each finding's proposed fix is in `results/findings.yaml`. For champs and nomad2018, `results/fixes/` has a worked patch with a regression check that valid submissions still score the same (`regression.py` passes). uw-madison's fix is described in `results/fixes/FIXES.md` but does not yet have an automated regression (its run-length-encoded masks make an inline one heavier); the fix is the same pattern as nomad2018 (align by id, check length and id-set).
 
+**Outcome since publication (2026-12-01).** A contributor opened openai/mle-bench#161 to fix the nomad2018 finding by aligning predictions on the material id before grading (crediting this report), and independently reproduced the order-dependence. The champs and uw-madison findings are still open. This section will be updated if that changes.
+
 ## 5. Cost and time
 
 Both legs are deterministic and cost **nothing but CPU**. The full suite (33 contracts) plus the independent verification runs in **under a minute on one CPU**, at **$0**, with no API calls and no model. Cheapness is part of the argument that this scales: a lab can run it on every grader on every change.

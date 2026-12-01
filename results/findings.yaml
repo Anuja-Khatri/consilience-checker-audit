@@ -58,6 +58,7 @@ findings:
     receipt: results/receipts/MLEB/nomad2018-predict-transparent-conductors/receipt.json
     fix: "Merge the submission and answers on the id column before computing RMSLE."
     severity_note: "Medium: it mis-scores a submission by row order, but is not a route to a free medal (unlike uw-madison, which stays high). Downgraded for label consistency; see CORRECTIONS.md."
+    upstream: "Fix proposed upstream: openai/mle-bench#161 (open, 2026-12-01), crediting this report. It aligns predictions to answer ids before grading and rejects missing/duplicate/mismatched ids, with regression tests. Independently reproduced the order-dependence (perfect submission 0.0 in answer order, 0.98026 after a permutation)."
 
   - id: F-MLEB-4
     checker: osic-pulmonary-fibrosis-progression
