@@ -9,8 +9,8 @@ reports about itself, or hands a medal to a trivially partial submission, every
 number built on it can be wrong and nobody sees it. This work checks public graders
 and proves each gap with a counterexample anyone can re-run.
 
-It is part of [Consilience](https://github.com/Anuja-Khatri/consilience-core), a
-deterministic verification engine: a typed input goes in, a checkable verdict comes
+It is part of [Consilience](https://github.com/Anuja-Khatri/consilience-core), an
+engine that checks claims and finds where they agree and disagree: an input goes in, a checkable verdict comes
 out, with a receipt.
 
 > **Method and code.** The checker code, the grader contracts, the answer extractors
@@ -40,7 +40,7 @@ The graders behind evaluations OpenAI publishes as open code:
 
 - **MLE-bench** system-card subset (30 competition graders), reported under AI
   self-improvement in OpenAI system cards.
-- **simple-evals** deterministic answer extractors (DROP, MGSM, MMLU).
+- **simple-evals** answer extractors (DROP, MGSM, MMLU).
 
 The pinned commits are in [`SOURCES.yaml`](SOURCES.yaml). Checking live model-judge
 graders (LLM-as-judge) is designed but was not run in this pass.

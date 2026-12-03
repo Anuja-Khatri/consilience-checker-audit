@@ -9,7 +9,7 @@ request.
 ## What is withheld
 
 - the checker code (`src/`, `check_independent.py`, `cli.py`);
-- the grader contracts, schemas and answer extractors (`contracts/`, `examples/`);
+- the grader contracts and answer extractors (`contracts/`, `examples/`);
 - the design, strategy and research documents (`SPEC.md`, `STRATEGY.md`,
   `PRODUCT_GUIDELINES.md`, `GRADERS.md`, `research/`, `DECISIONS.md`);
 - the packaging and regression scripts that run the removed code.
